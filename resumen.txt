@@ -1,1 +1,1 @@
-Hoy aprendi estas 3 cosas: 
+Primero aprendi a convertir una carpeta en repositorio git con git init
