@@ -1,1 +1,2 @@
 Primero aprendi a convertir una carpeta en repositorio git con git init
+Luego aprendi a guardar y subir el repositorio a internet
